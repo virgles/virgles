@@ -12,6 +12,14 @@ I work across the boundary between **business problems, technology and practical
 
 ## What I'm working on
 
+### 🤖 Operator One — Agentic AI & Governed Execution
+
+Developing an experimental AI-native operating platform for opportunity discovery, research, evaluation and execution.
+
+The current foundation includes deterministic workflows, automated tests and scheduled reporting. The longer-term objective is controlled autonomous execution, with explicit permissions, evidence provenance, auditability and human oversight.
+
+*Private project — early-stage development.*
+
 ### 🧠 Forge — Decision Intelligence & Optimisation
 
 A Python-based decision-support platform combining:
@@ -48,7 +56,7 @@ Exploring multimodal interaction, voice-led assistance and personalised guidance
 
 *Active development project — [virgles.com](https://virgles.com).*
 
-### 🚀 AI-Enabled Growth & Commercial Experimentation
+### 🚀 Viral One — AI-Enabled Growth & Commercial Experimentation
 
 Exploring how AI agents, automation and data-driven workflows can support the commercial lifecycle — from market research and opportunity identification through content creation, distribution, performance measurement and optimisation.
 
