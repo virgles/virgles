@@ -12,13 +12,31 @@ I work across the boundary between **business problems, technology and practical
 
 ## What I'm working on
 
-### 🤖 Operator One — Agentic AI & Governed Execution
+### 🤖 Operator One — AI-Native Business Operating Platform
 
-Developing an experimental AI-native operating platform for opportunity discovery, research, evaluation and execution.
+Designing an AI-native operating platform to help owner-led businesses understand, coordinate and improve how they work.
 
-The current foundation includes deterministic workflows, automated tests and scheduled reporting. The longer-term objective is controlled autonomous execution, with explicit permissions, evidence provenance, auditability and human oversight.
+The vision is a configurable system that can discover business processes, connect permitted systems and information, and support governed workflows across operations, customer service, finance and other functions. The design emphasises clear permissions, human approvals, audit trails and reliable execution rather than automation for its own sake.
 
-*Private project — early-stage development.*
+*Private project — early-stage platform development.*
+
+### 🚀 Viral One — Venture Studio & Commercial Experiments
+
+Building a portfolio of digital products, content and business experiments, with a practical focus on finding demand, creating useful products and testing routes to revenue.
+
+Current areas include digital publishing, video and storytelling, fitness-related concepts, affiliate commerce and application ideas. The portfolio also includes the **Virgles** and **Actually Useful** projects. Each opportunity is assessed on its own merits, while research, production, brand management and distribution methods can be reused across ventures.
+
+Automation is a tool for moving faster; the objective is to build and operate commercially viable products, not simply to automate an idea inbox.
+
+*Private venture portfolio — active experimentation; commercial outcomes are not implied.*
+
+### 📈 Slingshot — Quantitative Research
+
+Exploring systematic approaches to financial-market research and decision-making.
+
+Areas of work include quantitative analysis, simulation, historical testing and the development of repeatable research methods.
+
+*Private research project.*
 
 ### 🧠 Forge — Decision Intelligence & Optimisation
 
@@ -32,39 +50,21 @@ A Python-based decision-support platform combining:
 
 Initially applied to Fantasy Premier League as a complex environment for exploring decision-making under uncertainty.
 
-### 📈 Slingshot — Quantitative Research
+### 🛠️ Virgles — Practical AI-Powered Applications
 
-Exploring systematic approaches to financial-market research and decision-making.
+Designing and building a practical AI-enabled application that helps people solve everyday problems through conversational assistance, images and step-by-step guidance.
 
-Areas of work include quantitative analysis, simulation, historical testing and the development of repeatable research methods.
+The work spans product design, full-stack application development, authentication, databases, API integration, deployment and user experience.
 
-*Private research project.*
+Exploring multimodal interaction, voice-led assistance and personalised guidance based on users' skills, tools and experience.
+
+*Part of the Viral One portfolio; active development — [virgles.com](https://virgles.com).*
 
 ### 🔍 ARGUS — AI-Enabled Decision Support
 
 Exploring how AI can help people interpret complex information, identify relevant relationships and make better-informed decisions.
 
 *Early-stage private project.*
-
-### 🛠️ virgles — AI-Powered Application Development
-
-Designing and building a practical AI-enabled application that helps people solve everyday problems through conversational assistance, images and step-by-step guidance.
-
-The work spans product design, full-stack application development, authentication, databases, API integration, AI-assisted development, deployment and user experience.
-
-Exploring multimodal interaction, voice-led assistance and personalised guidance based on users' skills, tools and experience.
-
-*Active development project — [virgles.com](https://virgles.com).*
-
-### 🚀 Viral One — AI-Enabled Growth & Commercial Experimentation
-
-Exploring how AI agents, automation and data-driven workflows can support the commercial lifecycle — from market research and opportunity identification through content creation, distribution, performance measurement and optimisation.
-
-Current experiments include AI-assisted product research, short-form video production, affiliate marketing and low-cost digital distribution.
-
-The focus is on developing repeatable, measurable processes that reduce manual effort and connect technical capability with commercial outcomes.
-
-*Early-stage experimentation and workflow development.*
 
 ## Technologies & Methods
 
