@@ -38,7 +38,7 @@ Areas of work include quantitative analysis, simulation, historical testing and 
 
 *Private research project.*
 
-### 🧠 Forge — Decision Intelligence & Optimisation
+### 🧠 91 — Decision Intelligence & Optimisation
 
 A Python-based decision-support platform combining:
 
