@@ -76,6 +76,40 @@ Exploring how AI can help people interpret complex information, identify relevan
 
 **Business applications:** Operating-model design, process improvement, workflow automation and management reporting
 
+## Professional Development
+
+Continuous professional development alongside hands-on Artificial Intelligence and software development. The following includes both assessed credentials and completed learning courses.
+
+<details>
+<summary>OpenAI and Anthropic — December 2026 (12 courses)</summary>
+
+### OpenAI
+
+- AI Foundations
+- Applied AI Foundations
+- Agents and Workflows
+
+### Anthropic
+
+- AI Fluency: Framework and foundations
+- Claude Code 101
+- Claude Code in action
+- Introduction to Model Context Protocol (MCP)
+- Model Context Protocol: Advanced topics
+- Introduction to Subagents
+- Introduction to Agent Skills
+- AI-native SDLC playbook
+- Deploying Claude Enterprise with confidence: The five decisions that shape your rollout
+
+</details>
+
+### Earlier professional development
+
+- **Emeritus (2025):** AI for Business Innovation: Beyond Generative AI
+- **Netcom Training (2023):** Infrastructure Technician
+
+Credential details and completed training are listed on my [LinkedIn profile](https://www.linkedin.com/in/sv9999/).
+
 ## My Approach
 
 I approach technology from a business perspective:
